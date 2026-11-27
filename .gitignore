@@ -1,0 +1,13 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+# Binary translations generated from CSV (Godot docs, "Files to exclude from VCS")
+*.translation
+
+# Export output (web/Windows builds); export_presets.cfg itself is committed (4.1+ keeps credentials out of it)
+/build/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

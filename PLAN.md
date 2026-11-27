@@ -1,0 +1,112 @@
+# PLAN — Hold Still A Minute!
+
+Phase roadmap from PRD section 8. Build phase by phase: a phase closes only when every "Done when" check passes and the build is playable. No work on a later phase early. Feature freeze at the end of day 7.
+
+Pinned engine: **Godot 4.7.2.stable** (whole team, whole project).
+
+| Phase | Status |
+| --- | --- |
+| 0. Setup | **CURRENT** |
+| 1. Core camera | todo |
+| 2. Client loop | todo |
+| 3a. Opening + Chapter 1 | todo |
+| 3b. Chapter 2 | todo |
+| 3c. Chapter 3 | todo |
+| 4. Finale and wrap-up | todo |
+| 5. Release | todo |
+
+---
+
+## Phase 0 — Setup (CURRENT)
+
+- **Target days:** 1
+- **Goal:** a working, shared project that already exports to the web, plus proof that the art pipeline works.
+- **Deliverables:** repo; pinned Godot version; empty web export on itch.io (private); PLAN/TASK/LOG files; one test import per asset pack; art style test.
+- **Done when:**
+  - [ ] Empty web build runs in a browser.
+  - [ ] One Quaternius prop and one test sprite display correctly.
+
+## Phase 1 — Core camera
+
+- **Target days:** 1–3
+- **Goal:** the exposure renderer, the core risk, works and runs in the browser.
+- **Deliverables:** first-person movement; raise camera; hold-to-expose; real-time accumulation; old-photo shader; exposure band; peek (E); scoring numbers; one test scene.
+- **Done when:**
+  - [ ] Still prop comes out sharp.
+  - [ ] Moving sprite comes out as a ghost.
+  - [ ] Exposure meter reacts correctly.
+  - [ ] It runs smoothly in the web build.
+
+## Phase 2 — Client loop
+
+- **Target days:** 3–4
+- **Goal:** one complete client job, start to finish.
+- **Deliverables:** dialogue system with portraits; client job data; 3 plates; hand-over (F); reactions; album entry; auto-save.
+- **Done when:**
+  - [ ] Bernard the Bronze is playable start to finish, including failing and retrying.
+
+## Phase 3a — Opening + Chapter 1
+
+- **Target days:** 4–5
+- **Goal:** the opening teaches the rule by play; Day One is complete.
+- **Deliverables:** workshop opening with Biscuit; town square; Babette; Jules & Amélie; Vermillon scene.
+- **Done when:**
+  - [ ] A new player finishes Chapter 1 without help.
+
+## Phase 3b — Chapter 2
+
+- **Target days:** 5–6
+- **Goal:** staging puzzles work.
+- **Deliverables:** market and farm; staging items (fish, gate, bell/carrot, candy); Minou; Bastien; Mimi & Momo; sabotage beat.
+- **Done when:**
+  - [ ] All 3 staging puzzles are solvable.
+  - [ ] Testers understand them from dialogue hints.
+
+## Phase 3c — Chapter 3
+
+- **Target days:** 6–7
+- **Goal:** crowds, blocking and double exposure; the review puzzle.
+- **Deliverables:** festival; Mayor; Ondine (double exposure); The Tambourines (briefing + live show with cymbal cue).
+- **Done when:**
+  - [ ] All 3 jobs are solvable.
+  - [ ] **Feature freeze at end of day 7.**
+
+## Phase 4 — Finale and wrap-up
+
+- **Target days:** 8–9
+- **Goal:** the full game, start to every ending.
+- **Deliverables:** finale crowd shot; 3 endings; title screen intro; main menu; chapter select; settings; audio pass; tuning; bug fixing.
+- **Done when:**
+  - [ ] Full playthrough with each ending reached at least once.
+  - [ ] No blocking bugs.
+
+## Phase 5 — Release
+
+- **Target days:** 10
+- **Goal:** submitted.
+- **Deliverables:** final web + Windows builds; itch.io page; screenshots/GIFs; credits.
+- **Done when:**
+  - [ ] Submitted before the deadline, with time to spare.
+
+---
+
+## Cut list (if behind schedule, cut in this order)
+
+1. Album screen
+2. Chapter select (keep Continue)
+3. "Okay" ending (keep Great and Bad)
+4. Ondine's double exposure (replace with a simpler timing job)
+5. The Tambourines' backstage phase (use hints from a band manager instead)
+
+Never cut: the exposure renderer, the opening's first photo, the finale.
+
+## Working rules
+
+- Before any work, read PLAN.md, TASK.md and LOG.md.
+- Work only on tasks from the CURRENT phase.
+- One task at a time: mark it "doing", implement, test, mark "done", add a LOG.md entry, then stop and report.
+- Uncertain Godot class, method or setting: check the Godot 4 docs; never guess APIs.
+- Closing a phase: record the "Done when" results in LOG.md, move CURRENT to the next phase, create its tasks in TASK.md.
+- Any scope, design or schedule change: write a "Decision" in LOG.md, update PLAN.md, ask the team before continuing.
+- Never add AI-generated art or audio. Code may be AI-written.
+- Keep CREDITS.md updated whenever an asset is added.
